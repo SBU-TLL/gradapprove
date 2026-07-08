@@ -1,0 +1,45 @@
+# Keep the production image clean and free of dev/VCS/secret/dead material.
+
+# Version control & this build's own files
+.git
+.gitignore
+.dockerignore
+Dockerfile
+
+# Local DDEV development environment (dev-only; never deployed)
+.ddev/
+
+# Local env / secrets — production uses runtime env vars + mounted secret
+.env
+.env.*
+credentials.json
+
+# Composer deps are rebuilt in the image's build stage
+vendor/
+
+# Debug helper (dumps $_SERVER; gated to DDEV, but not needed in prod at all)
+showserver.php
+
+# --- Dev/test/old cruft & unrelated leftovers (must not ship to prod) ---
+test_*.php
+test*.html
+old_*.php
+roles copy.php
+*.bak
+Spanish Aztec War*.html
+
+# Node / package tooling
+node_modules/
+
+# Docs
+*.md
+README*
+
+# OS / editor junk (Finder metadata, AppleDouble resource forks, swap files)
+.DS_Store
+**/.DS_Store
+._*
+**/._*
+Thumbs.db
+*.swp
+*.swo
