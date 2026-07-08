@@ -1,7 +1,7 @@
 <?php
-require "spreadsheet.php";
-require "group.php";
-require "util.php";
+require_once "spreadsheet.php";
+require_once "group.php";
+require_once "util.php";
 $util = new Util();
 
 $spreadsheet = new Spreadsheet("1vkRW7B33edqK_tlkcMFeVsaZowG_7PnjAwBkb2LN9n8");

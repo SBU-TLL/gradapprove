@@ -1,4 +1,4 @@
-name: SbuApproveOct20-25
+name: gradapprove
 type: php
 docroot: ""
 php_version: "8.3"
@@ -6,9 +6,8 @@ webserver_type: nginx-fpm
 xdebug_enabled: false
 additional_hostnames: []
 additional_fqdns: []
-database:
-    type: mariadb
-    version: "10.11"
+# App uses the Google Sheets API + flat files (store.txt/log.json) — no database.
+omit_containers: [db]
 use_dns_when_possible: true
 composer_version: "2"
 web_environment: []

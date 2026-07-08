@@ -1,6 +1,6 @@
 <?php
-require("spreadsheet.php");
-require("group.php");
+require_once("spreadsheet.php");
+require_once("group.php");
 $group = new Group();
 
  

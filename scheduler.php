@@ -1,6 +1,6 @@
 <?php
-require 'vendor/autoload.php';
-require 'spreadsheet.php';
+require_once 'vendor/autoload.php';
+require_once 'spreadsheet.php';
 require 'email_send.php';
 
 // Main spreadsheet ID

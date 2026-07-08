@@ -1,6 +1,6 @@
 <?php
-require 'vendor/autoload.php';
-require 'spreadsheet.php';
+require_once 'vendor/autoload.php';
+require_once 'spreadsheet.php';
 
 // $spreadsheetId = "1qCXZyon6chwQreXi8eBbaZ6Qmu5jWwJ2bFcvvVUmqXk";
 $spreadsheet = new Spreadsheet($spreadsheetId);

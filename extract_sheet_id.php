@@ -1,6 +1,6 @@
 <?php
 
-require "spreadsheet.php";
+require_once "spreadsheet.php";
 
 // "Sheet ID" sheet's ID
 // $spreadsheetId = "1qCXZyon6chwQreXi8eBbaZ6Qmu5jWwJ2bFcvvVUmqXk";
