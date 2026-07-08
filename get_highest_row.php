@@ -1,6 +1,6 @@
 <?php
-require 'vendor/autoload.php';
-require 'spreadsheet.php';
+require_once 'vendor/autoload.php';
+require_once 'spreadsheet.php';
 
 // $client = new Google_Client();
 // $client->setApplicationName('Google Sheets API PHP');

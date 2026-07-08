@@ -1,5 +1,5 @@
 <?php
-require("spreadsheet.php");
+require_once("spreadsheet.php");
 
 // print_r($_GET);
 // exit;   

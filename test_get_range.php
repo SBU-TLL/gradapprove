@@ -1,7 +1,7 @@
 <?php
 
-require __DIR__ . '/vendor/autoload.php';
-require 'spreadsheet.php';
+require_once __DIR__ . '/vendor/autoload.php';
+require_once 'spreadsheet.php';
 
 // Replace 'YOUR_SPREADSHEET_ID' with your actual Google Sheet ID
 // $sheetId = '1qCXZyon6chwQreXi8eBbaZ6Qmu5jWwJ2bFcvvVUmqXk';

@@ -1,6 +1,6 @@
 <?php
-require 'vendor/autoload.php';
-require 'spreadsheet.php';
+require_once 'vendor/autoload.php';
+require_once 'spreadsheet.php';
 
 // print_r($_GET);
 // exit;

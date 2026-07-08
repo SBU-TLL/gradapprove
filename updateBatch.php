@@ -1,7 +1,7 @@
 <?php
-require "spreadsheet.php";
-require "group.php";
-require "util.php";
+require_once "spreadsheet.php";
+require_once "group.php";
+require_once "util.php";
 
 $sheetName     = "Game States";
 $testData      = $_POST;
