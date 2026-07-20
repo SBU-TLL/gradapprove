@@ -1,5 +1,5 @@
 <?php
-require_once 'vendor/autoload.php';
+require_once '../vendor/autoload.php';
 require_once 'spreadsheet.php';
 
 // print_r($_GET);
